@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import CarsHero from "../components/CarsHero";
-import { cars } from "../data/Cars";
+import { cars } from "../data/cars";
 import { Link } from "react-router-dom";
 
 function Cars() {
