@@ -1,47 +1,57 @@
 export const cars = [
   {
-    id: "1",
+    id: "glb200",
     brand: "Mercedes-Benz",
     name: "GLB-Class",
     category: "continental",
-    image: "/pic1.jpg",
-    price: "$180,000",
-    description: "Spacious SUV perfect for families.",
+    price: "$220,000",
+    image: "/cars/glb.jpg",
+    description: "Spacious luxury SUV with advanced tech and smooth driving experience."
   },
   {
-    id: "2",
+    id: "cls53",
     brand: "Mercedes-Benz",
     name: "CLS-Class",
     category: "continental",
-    image: "/pic1.jpg",
-    price: "$210,000",
-    description: "Luxury coupe with sporty performance.",
+    price: "$280,000",
+    image: "/cars/cls.jpg",
+    description: "Elegant coupe sedan with powerful AMG performance."
   },
   {
-    id: "3",
+    id: "g63",
     brand: "Mercedes-Benz",
     name: "G-Class",
     category: "continental",
-    image: "/pic1.jpg",
-    price: "$450,000",
-    description: "Iconic off-road luxury vehicle.",
+    price: "$500,000",
+    image: "/cars/g63.jpg",
+    description: "Iconic luxury SUV with unmatched road presence and power."
   },
+
   {
-    id: "4",
+    id: "civic",
     brand: "Honda",
     name: "Civic",
     category: "japanese",
-    image: "/pic1.jpg",
     price: "$120,000",
-    description: "Reliable and fuel-efficient sedan.",
+    image: "/cars/civic.jpg",
+    description: "Reliable and fuel-efficient daily driver."
   },
   {
-    id: "5",
+    id: "camry",
     brand: "Toyota",
-    name: "Supra",
+    name: "Camry",
     category: "japanese",
-    image: "/pic1.jpg",
-    price: "$230,000",
-    description: "High performance sports car.",
+    price: "$150,000",
+    image: "/cars/camry.jpg",
+    description: "Comfortable sedan known for durability and smooth ride."
   },
+  {
+    id: "gtr",
+    brand: "Nissan",
+    name: "GTR",
+    category: "japanese",
+    price: "$400,000",
+    image: "/cars/gtr.jpg",
+    description: "High-performance sports car with insane acceleration."
+  }
 ];
